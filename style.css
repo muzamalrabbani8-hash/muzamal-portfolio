@@ -4095,3 +4095,20 @@ img {
         margin-top: 8px !important;
     }
 }
+
+/* Ensure arrows never hide, wrap awkwardly, or corrupt on mobile */
+a, button, span, .footer-social-pill, .footer-cta-btn, .magnetic {
+    text-rendering: optimizeLegibility;
+}
+
+.footer-social-pill span,
+.button-arrow,
+.footer-cta-btn span,
+.case-link span {
+    display: inline-block !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif !important;
+    font-style: normal !important;
+    line-height: 1 !important;
+    margin-left: 6px;
+    vertical-align: middle;
+}
