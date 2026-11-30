@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <title>Skills - Hammad</title>
@@ -8,14 +8,30 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Manrope:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <style>
+        .skills-content { padding: 80px 40px 150px; max-width: var(--container); margin: auto; }
+        .skills-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; }
+        .skills-group h3 { font-family: var(--font-display); font-size: 22px; font-weight: 600; margin-bottom: 26px; border-bottom: 1px solid var(--border); padding-bottom: 15px; letter-spacing: 2px; }
+        .tool-list, .expertise-list { display: flex; flex-direction: column; gap: 13px; }
+        .tool-item, .expertise-item { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 17px 18px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg-card); }
+        .tool-item span:first-child, .expertise-item span:first-child { font-size: 14px; }
+        .skill-type { color: var(--accent); font-size: 9px; letter-spacing: 1.5px; text-transform: uppercase; white-space: nowrap; }
+        .skill-note { color: var(--text-soft); font-size: 13px; line-height: 1.8; margin: -8px 0 24px; }
+        @media (max-width: 700px) {
+            .skills-content { padding: 55px 22px 90px; }
+            .skills-grid { grid-template-columns: 1fr; gap: 48px; }
+            .tool-item, .expertise-item { padding: 15px; }
+        }
+    </style>
 </head>
 <body>
-<div class="page-loader" id="pageLoader"><div class="loader-inner"><div class="loader-logo"><span>Hammad</span></div><div class="loader-text"><span>CREATIVE</span><span>DESIGNER</span></div><div class="loader-progress"><div class="loader-progress-bar"></div></div><span class="loader-number">00</span></div></div>
+<div class="page-loader" id="pageLoader"><div class="loader-inner"><div class="loader-logo"><span>Hammad</span></div><div class="loader-text"><span>UI/UX</span><span>DESIGNER</span></div><div class="loader-progress"><div class="loader-progress-bar"></div></div><span class="loader-number">00</span></div></div>
 <div class="cursor-dot"></div>
 <div class="cursor-circle"></div>
 <div class="noise"></div>
 <div class="mouse-glow"></div>
 <div class="background-grid"></div>
+
 <header class="navbar"><div class="nav-container">
     <a href="index.html" class="logo magnetic"><span>H.</span></a>
     <nav class="nav-menu">
@@ -29,45 +45,84 @@
     <div class="nav-right-group"><div class="available-box"><span class="available-dot"></span>Available For Work</div><button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle theme">&#9728;&#65039;</button></div>
     <button class="menu-btn" id="menuBtn" aria-label="Menu"><span></span><span></span></button>
 </div></header>
+
 <div class="mobile-menu" id="mobileMenu"><div class="mobile-menu-inner">
-        <a href="index.html"><span></span>HOME</a>
-        <a href="about.html"><span></span>ABOUT</a>
-        <a href="services.html"><span></span>SERVICES</a>
-        <a href="projects.html"><span></span>PROJECTS</a>
-        <a href="skills.html"><span></span>SKILLS</a>
-        <a href="contact.html"><span></span>CONTACT</a>
+    <a href="index.html"><span></span>HOME</a>
+    <a href="about.html"><span></span>ABOUT</a>
+    <a href="services.html"><span></span>SERVICES</a>
+    <a href="projects.html"><span></span>PROJECTS</a>
+    <a href="skills.html"><span></span>SKILLS</a>
+    <a href="contact.html"><span></span>CONTACT</a>
 </div></div>
+
 <main>
-<section class="hero" style="min-height:55vh;padding-bottom:20px;"><div class="hero-container"><div class="hero-left"><div class="hero-status fade-up"><span class="status-line"></span>MY TOOLKIT</div><div class="hero-heading"><div class="hero-line"><span class="hero-word">DESIGN</span></div><div class="hero-line"><span class="hero-word" style="color:transparent;-webkit-text-stroke:1px var(--text);">SKILLS.</span></div></div></div></div></section>
-<section style="padding:80px 40px 150px;max-width:var(--container);margin:auto;"><div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;">
-<div class="fade-up"><h3 style="font-family:var(--font-display);font-size:22px;font-weight:600;margin-bottom:30px;border-bottom:1px solid var(--border);padding-bottom:15px;letter-spacing:2px;">SOFTWARE</h3>
-<div style="display:flex;flex-direction:column;gap:22px;">
-<div><div style="display:flex;justify-content:space-between;margin-bottom:8px;"><span style="font-size:14px;">Adobe Photoshop</span><span style="font-size:12px;color:var(--accent);">95%</span></div><div style="height:2px;background:var(--border);border-radius:2px;"><div style="height:100%;width:95%;background:var(--accent);border-radius:2px;"></div></div></div>
-<div><div style="display:flex;justify-content:space-between;margin-bottom:8px;"><span style="font-size:14px;">Adobe Illustrator</span><span style="font-size:12px;color:var(--accent);">90%</span></div><div style="height:2px;background:var(--border);border-radius:2px;"><div style="height:100%;width:90%;background:var(--accent);border-radius:2px;"></div></div></div>
-<div><div style="display:flex;justify-content:space-between;margin-bottom:8px;"><span style="font-size:14px;">Figma</span><span style="font-size:12px;color:var(--accent);">88%</span></div><div style="height:2px;background:var(--border);border-radius:2px;"><div style="height:100%;width:88%;background:var(--accent);border-radius:2px;"></div></div></div>
-<div><div style="display:flex;justify-content:space-between;margin-bottom:8px;"><span style="font-size:14px;">Adobe XD</span><span style="font-size:12px;color:var(--accent);">80%</span></div><div style="height:2px;background:var(--border);border-radius:2px;"><div style="height:100%;width:80%;background:var(--accent);border-radius:2px;"></div></div></div>
-<div><div style="display:flex;justify-content:space-between;margin-bottom:8px;"><span style="font-size:14px;">InDesign</span><span style="font-size:12px;color:var(--accent);">75%</span></div><div style="height:2px;background:var(--border);border-radius:2px;"><div style="height:100%;width:75%;background:var(--accent);border-radius:2px;"></div></div></div>
-</div></div>
-<div class="fade-up"><h3 style="font-family:var(--font-display);font-size:22px;font-weight:600;margin-bottom:30px;border-bottom:1px solid var(--border);padding-bottom:15px;letter-spacing:2px;">EXPERTISE</h3>
-<div style="display:flex;flex-direction:column;gap:14px;">
-<div style="display:flex;justify-content:space-between;align-items:center;padding:16px;border:1px solid var(--border);border-radius:10px;background:var(--bg-card);"><span style="font-size:14px;">User Interface Design</span><span style="font-size:9px;letter-spacing:1px;color:var(--accent);background:var(--accent-soft);padding:4px 12px;border-radius:30px;border:1px solid var(--accent);">Advanced</span></div>
-<div style="display:flex;justify-content:space-between;align-items:center;padding:16px;border:1px solid var(--border);border-radius:10px;background:var(--bg-card);"><span style="font-size:14px;">User Experience (UX)</span><span style="font-size:9px;letter-spacing:1px;color:var(--accent);background:var(--accent-soft);padding:4px 12px;border-radius:30px;border:1px solid var(--accent);">Advanced</span></div>
-<div style="display:flex;justify-content:space-between;align-items:center;padding:16px;border:1px solid var(--border);border-radius:10px;background:var(--bg-card);"><span style="font-size:14px;">Typography &amp; Layout</span><span style="font-size:9px;letter-spacing:1px;color:var(--accent);background:var(--accent-soft);padding:4px 12px;border-radius:30px;border:1px solid var(--accent);">Expert</span></div>
-<div style="display:flex;justify-content:space-between;align-items:center;padding:16px;border:1px solid var(--border);border-radius:10px;background:var(--bg-card);"><span style="font-size:14px;">Brand Identity</span><span style="font-size:9px;letter-spacing:1px;color:var(--accent);background:var(--accent-soft);padding:4px 12px;border-radius:30px;border:1px solid var(--accent);">Expert</span></div>
-<div style="display:flex;justify-content:space-between;align-items:center;padding:16px;border:1px solid var(--border);border-radius:10px;background:var(--bg-card);"><span style="font-size:14px;">Color Theory</span><span style="font-size:9px;letter-spacing:1px;color:var(--accent);background:var(--accent-soft);padding:4px 12px;border-radius:30px;border:1px solid var(--accent);">Expert</span></div>
-<div style="display:flex;justify-content:space-between;align-items:center;padding:16px;border:1px solid var(--border);border-radius:10px;background:var(--bg-card);"><span style="font-size:14px;">Packaging Design</span><span style="font-size:9px;letter-spacing:1px;color:var(--accent);background:var(--accent-soft);padding:4px 12px;border-radius:30px;border:1px solid var(--accent);">Intermediate</span></div>
-</div></div>
-</div></section>
+<section class="hero" style="min-height:55vh;padding-bottom:20px;">
+    <div class="hero-container"><div class="hero-left">
+        <div class="hero-status reveal-up"><span class="status-line"></span>MY TOOLKIT</div>
+        <div class="hero-heading">
+            <div class="hero-line"><span class="hero-word">DESIGN</span></div>
+            <div class="hero-line"><span class="hero-word" style="color:transparent;-webkit-text-stroke:1px var(--text);">SKILLS.</span></div>
+        </div>
+    </div></div>
+</section>
+
+<section class="skills-content">
+    <div class="skills-grid">
+        <div class="skills-group reveal-up">
+            <h3>DESIGN TOOLS</h3>
+            <p class="skill-note">Tools used to plan, design and communicate digital experiences.</p>
+            <div class="tool-list">
+                <div class="tool-item"><span>Figma</span><span class="skill-type">UI Design &amp; Prototyping</span></div>
+                <div class="tool-item"><span>FigJam</span><span class="skill-type">Research &amp; Collaboration</span></div>
+                <div class="tool-item"><span>Adobe XD</span><span class="skill-type">Interface Design</span></div>
+            </div>
+        </div>
+
+        <div class="skills-group reveal-up">
+            <h3>UX DESIGN SKILLS</h3>
+            <div class="expertise-list">
+                <div class="expertise-item"><span>User Research</span><span class="skill-type">UX</span></div>
+                <div class="expertise-item"><span>Information Architecture</span><span class="skill-type">UX</span></div>
+                <div class="expertise-item"><span>User Flows &amp; Journey Mapping</span><span class="skill-type">UX</span></div>
+                <div class="expertise-item"><span>Wireframing</span><span class="skill-type">UX</span></div>
+                <div class="expertise-item"><span>Prototyping</span><span class="skill-type">UX</span></div>
+                <div class="expertise-item"><span>Usability Testing</span><span class="skill-type">UX</span></div>
+            </div>
+        </div>
+
+        <div class="skills-group reveal-up">
+            <h3>UI DESIGN SKILLS</h3>
+            <div class="expertise-list">
+                <div class="expertise-item"><span>User Interface Design</span><span class="skill-type">UI</span></div>
+                <div class="expertise-item"><span>Visual Hierarchy</span><span class="skill-type">UI</span></div>
+                <div class="expertise-item"><span>Typography &amp; Layout</span><span class="skill-type">UI</span></div>
+                <div class="expertise-item"><span>Color &amp; Contrast</span><span class="skill-type">UI</span></div>
+                <div class="expertise-item"><span>Responsive Web Design</span><span class="skill-type">UI</span></div>
+                <div class="expertise-item"><span>Design Systems &amp; Components</span><span class="skill-type">UI</span></div>
+            </div>
+        </div>
+
+        <div class="skills-group reveal-up">
+            <h3>PRODUCT DESIGN</h3>
+            <div class="expertise-list">
+                <div class="expertise-item"><span>Dashboard &amp; SaaS Interfaces</span><span class="skill-type">Product</span></div>
+                <div class="expertise-item"><span>Mobile App Design</span><span class="skill-type">Product</span></div>
+                <div class="expertise-item"><span>Web Application Design</span><span class="skill-type">Product</span></div>
+                <div class="expertise-item"><span>Accessibility Basics</span><span class="skill-type">Product</span></div>
+            </div>
+        </div>
+    </div>
+</section>
 </main>
 
 <footer class="footer">
     <div class="footer-cta-row"><div class="footer-cta-inner"><div class="footer-cta-text"><span class="footer-cta-label">READY TO COLLABORATE?</span><h2 class="footer-cta-heading">LETS BUILD<br>SOMETHING<br><em>GREAT.</em></h2></div><a href="contact.html" class="footer-cta-btn magnetic">START A PROJECT &#8599;</a></div></div>
     <div class="footer-main">
         <div class="footer-brand">
-            <!-- <div class="footer-profile-img"><img src="hammad.png" alt="Hammad"></div> -->
-            <a href="index.html" class="footer-logo">HAMMAD<span>.</span></a><p class="footer-tagline">Graphic Designer<br>&amp; UI/UX Designer</p><span class="footer-badge">&#9679; Available For Work</span></div>
+            <a href="index.html" class="footer-logo">HAMMAD<span>.</span></a><p class="footer-tagline">UI/UX Designer</p><span class="footer-badge">&#9679; Available For Work</span>
+        </div>
         <div class="footer-col"><span class="footer-col-label">PAGES</span><div class="footer-page-links"><a href="index.html" class="footer-page-link"><span class="fp-num">01</span>Home</a><a href="about.html" class="footer-page-link"><span class="fp-num">02</span>About</a><a href="services.html" class="footer-page-link"><span class="fp-num">03</span>Services</a><a href="projects.html" class="footer-page-link"><span class="fp-num">04</span>Projects</a><a href="skills.html" class="footer-page-link"><span class="fp-num">05</span>Skills</a><a href="contact.html" class="footer-page-link"><span class="fp-num">06</span>Contact</a></div></div>
-        <div class="footer-col"><span class="footer-col-label">FIND ME ON</span><div class="footer-social-links"><a href="https://www.behance.net/hammadiftikha" target="_blank" class="footer-social-pill">Behance<span>&#8599;</span></a><a href="https://dribbble.com/h-a-m-m-a-d" target="_blank" class="footer-social-pill">Dribbble<span>&#8599;</span></a><a href="https://www.linkedin.com/in/hammad-iftikhar-91bab0430/" target="_blank" class="footer-social-pill">LinkedIn<span>&#8599;</span></a><a href="https://instagram.com/hammadiftikharr/" target="_blank" class="footer-social-pill">Instagram<span>&#8599;</span></a></div></div>
+        <div class="footer-col"><span class="footer-col-label">FIND ME ON</span><div class="footer-social-links"><a href="https://www.behance.net/hammadiftikha" target="_blank" rel="noopener" class="footer-social-pill">Behance<span>&#8599;</span></a><a href="https://dribbble.com/h-a-m-m-a-d" target="_blank" rel="noopener" class="footer-social-pill">Dribbble<span>&#8599;</span></a><a href="https://www.linkedin.com/in/hammad-iftikhar-91bab0430/" target="_blank" rel="noopener" class="footer-social-pill">LinkedIn<span>&#8599;</span></a><a href="https://instagram.com/hammadiftikharr/" target="_blank" rel="noopener" class="footer-social-pill">Instagram<span>&#8599;</span></a></div></div>
     </div>
     <div class="footer-bottom"><span>&copy; 2026 HAMMAD. ALL RIGHTS RESERVED.</span><span>DESIGN &bull; CREATE &bull; EXPERIENCE</span><button class="back-to-top" id="backToTop">BACK TO TOP &#8593;</button></div>
 </footer>
