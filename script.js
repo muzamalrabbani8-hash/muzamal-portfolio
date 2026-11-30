@@ -131,12 +131,15 @@ document.addEventListener('DOMContentLoaded', () => {
     // ========================================================
     // 4. MOBILE MENU TOGGLE
     // ========================================================
-    const menuToggle = document.getElementById('menuToggle');
+    const menuToggle = document.getElementById('menuBtn') || document.getElementById('menuToggle');
     const mobileMenu = document.getElementById('mobileMenu');
 
     if (menuToggle && mobileMenu) {
-        menuToggle.addEventListener('click', () => {
+        menuToggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            menuToggle.classList.toggle('open');
             menuToggle.classList.toggle('active');
+            mobileMenu.classList.toggle('open');
             mobileMenu.classList.toggle('active');
             document.body.classList.toggle('menu-open');
         });
@@ -144,10 +147,23 @@ document.addEventListener('DOMContentLoaded', () => {
         // Close when a link is clicked
         mobileMenu.querySelectorAll('a').forEach(link => {
             link.addEventListener('click', () => {
+                menuToggle.classList.remove('open');
                 menuToggle.classList.remove('active');
+                mobileMenu.classList.remove('open');
                 mobileMenu.classList.remove('active');
                 document.body.classList.remove('menu-open');
             });
+        });
+
+        // Close on clicking outside / backdrop
+        document.addEventListener('click', (e) => {
+            if (mobileMenu.classList.contains('open') && !mobileMenu.contains(e.target) && !menuToggle.contains(e.target)) {
+                menuToggle.classList.remove('open');
+                menuToggle.classList.remove('active');
+                mobileMenu.classList.remove('open');
+                mobileMenu.classList.remove('active');
+                document.body.classList.remove('menu-open');
+            }
         });
     }
 
