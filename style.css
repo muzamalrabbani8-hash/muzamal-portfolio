@@ -4062,3 +4062,36 @@ img {
         font-size: 34px !important;
     }
 }
+
+/* ======================================================
+   MOBILE LOADER SCREEN STYLING & FIXES
+====================================================== */
+@media (max-width: 768px) {
+    .page-loader {
+        padding: 20px;
+    }
+    .loader-inner {
+        width: 88% !important;
+        max-width: 360px !important;
+    }
+    .loader-logo {
+        font-size: clamp(40px, 12vw, 56px) !important;
+        letter-spacing: -2px !important;
+        line-height: 1 !important;
+    }
+    .loader-text {
+        font-size: 9px !important;
+        letter-spacing: 2px !important;
+        gap: 12px !important;
+        margin-top: 12px !important;
+        flex-wrap: wrap;
+    }
+    .loader-progress {
+        margin-top: 25px !important;
+        height: 2px !important;
+    }
+    .loader-number {
+        font-size: 11px !important;
+        margin-top: 8px !important;
+    }
+}

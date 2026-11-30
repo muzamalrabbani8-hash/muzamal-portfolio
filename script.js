@@ -19,17 +19,21 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Hide loader after animation finishes
-    window.addEventListener('load', () => {
+    const hideLoader = () => {
+        if (!loader || loader.classList.contains('loaded')) return;
+        loader.classList.add('loaded');   // for .page-loader
+        loader.classList.add('hidden');   // for .loader (old)
         setTimeout(() => {
-            if (loader) {
-                loader.classList.add('loaded');   // for .page-loader
-                loader.classList.add('hidden');   // for .loader (old)
-                setTimeout(() => {
-                    loader.style.display = 'none'; // fully remove from paint
-                }, 700);
-            }
-        }, 1900); // let the progress bar finish its animation (1.7s)
+            loader.style.display = 'none'; // fully remove from paint
+        }, 700);
+    };
+
+    window.addEventListener('load', () => {
+        setTimeout(hideLoader, 1600);
     });
+
+    // Mobile / Slow network fallback: Never stay stuck for more than 2.8 seconds
+    setTimeout(hideLoader, 2800);
 
 
     // ========================================================
