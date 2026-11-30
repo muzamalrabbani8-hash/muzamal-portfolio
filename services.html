@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <title>Services - Hammad</title>
@@ -8,53 +8,54 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Manrope:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <style>
+        .services-wrap{padding:24px 40px 140px;max-width:var(--container);margin:auto}
+        .service-row{border-top:1px solid var(--border);padding:42px 0;display:grid;grid-template-columns:90px minmax(220px,1fr) 1.5fr;gap:35px;align-items:start}
+        .service-row:last-child{border-bottom:1px solid var(--border)}
+        .service-number{font-size:11px;letter-spacing:3px;color:var(--accent);padding-top:8px}
+        .service-title{font-family:var(--font-display);font-size:clamp(25px,3vw,38px);font-weight:600;line-height:1.12;margin:0}
+        .service-copy p{color:var(--text-soft);line-height:1.9;font-size:14px;margin:0 0 22px;max-width:620px}
+        .service-tags{display:flex;flex-wrap:wrap;gap:9px}
+        .service-tags span{font-size:10px;letter-spacing:.5px;border:1px solid var(--border);padding:7px 14px;border-radius:30px;color:var(--text-soft)}
+        .service-note{margin-top:90px;padding:45px;border:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;gap:30px}
+        .service-note small{display:block;color:var(--accent);font-size:10px;letter-spacing:3px;margin-bottom:14px}
+        .service-note h2{font-family:var(--font-display);font-size:clamp(25px,4vw,46px);line-height:1.12;margin:0}
+        .service-note p{max-width:390px;color:var(--text-soft);font-size:13px;line-height:1.8;margin:0}
+        @media(max-width:760px){.services-hero{min-height:38vh!important}.services-wrap{padding:20px 22px 90px}.services-intro{margin:0 0 35px}.service-row{grid-template-columns:42px 1fr;gap:15px;padding:32px 0}.service-copy{grid-column:2}.service-title{font-size:27px}.service-note{margin-top:55px;padding:28px;display:block}.service-note p{margin-top:22px}}
+    </style>
 </head>
 <body>
 <div class="page-loader" id="pageLoader"><div class="loader-inner"><div class="loader-logo"><span>Hammad</span></div><div class="loader-text"><span>CREATIVE</span><span>DESIGNER</span></div><div class="loader-progress"><div class="loader-progress-bar"></div></div><span class="loader-number">00</span></div></div>
-<div class="cursor-dot"></div>
-<div class="cursor-circle"></div>
-<div class="noise"></div>
-<div class="mouse-glow"></div>
-<div class="background-grid"></div>
+<div class="cursor-dot"></div><div class="cursor-circle"></div><div class="noise"></div><div class="mouse-glow"></div><div class="background-grid"></div>
 <header class="navbar"><div class="nav-container">
     <a href="index.html" class="logo magnetic"><span>H.</span></a>
     <nav class="nav-menu">
-        <a href="index.html" class="nav-link"><span></span>Home</a>
-        <a href="about.html" class="nav-link"><span></span>About</a>
-        <a href="services.html" class="nav-link active"><span></span>Services</a>
-        <a href="projects.html" class="nav-link"><span></span>Projects</a>
-        <a href="skills.html" class="nav-link"><span></span>Skills</a>
-        <a href="contact.html" class="nav-link"><span></span>Contact</a>
+        <a href="index.html" class="nav-link"><span></span>Home</a><a href="about.html" class="nav-link"><span></span>About</a><a href="services.html" class="nav-link active"><span></span>Services</a><a href="projects.html" class="nav-link"><span></span>Projects</a><a href="skills.html" class="nav-link"><span></span>Skills</a><a href="contact.html" class="nav-link"><span></span>Contact</a>
     </nav>
     <div class="nav-right-group"><div class="available-box"><span class="available-dot"></span>Available For Work</div><button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle theme">&#9728;&#65039;</button></div>
     <button class="menu-btn" id="menuBtn" aria-label="Menu"><span></span><span></span></button>
 </div></header>
 <div class="mobile-menu" id="mobileMenu"><div class="mobile-menu-inner">
-        <a href="index.html"><span></span>HOME</a>
-        <a href="about.html"><span></span>ABOUT</a>
-        <a href="services.html"><span></span>SERVICES</a>
-        <a href="projects.html"><span></span>PROJECTS</a>
-        <a href="skills.html"><span></span>SKILLS</a>
-        <a href="contact.html"><span></span>CONTACT</a>
+    <a href="index.html"><span></span>HOME</a><a href="about.html"><span></span>ABOUT</a><a href="services.html"><span></span>SERVICES</a><a href="projects.html"><span></span>PROJECTS</a><a href="skills.html"><span></span>SKILLS</a><a href="contact.html"><span></span>CONTACT</a>
 </div></div>
 <main>
-<section class="hero" style="min-height:55vh;padding-bottom:20px;"><div class="hero-container"><div class="hero-left"><div class="hero-status fade-up"><span class="status-line"></span>MY EXPERTISE</div><div class="hero-heading"><div class="hero-line"><span class="hero-word">DIGITAL</span></div><div class="hero-line"><span class="hero-word" style="color:transparent;-webkit-text-stroke:1px var(--text);">SERVICES.</span></div></div></div></div></section>
-<section style="padding:80px 40px 150px;max-width:var(--container);margin:auto;"><div style="display:flex;flex-direction:column;gap:0;">
-<div class="fade-up" style="border-top:1px solid var(--border);padding:50px 0;display:grid;grid-template-columns:1fr 2fr;gap:60px;"><div><span style="font-size:10px;letter-spacing:3px;color:var(--accent);display:block;margin-bottom:12px;">01</span><h3 style="font-family:var(--font-display);font-size:32px;font-weight:600;line-height:1.1;">UI/UX<br>Design</h3></div><div><p style="color:var(--text-soft);line-height:1.9;font-size:15px;margin-bottom:25px;">Crafting intuitive, user-centric interfaces for web and mobile. Wireframing, prototyping, and high-fidelity design that guide users effortlessly.</p><div style="display:flex;flex-wrap:wrap;gap:10px;"><span style="font-size:10px;border:1px solid var(--border);padding:6px 16px;border-radius:30px;color:var(--text-soft);">Wireframing</span><span style="font-size:10px;border:1px solid var(--border);padding:6px 16px;border-radius:30px;color:var(--text-soft);">Prototyping</span><span style="font-size:10px;border:1px solid var(--border);padding:6px 16px;border-radius:30px;color:var(--text-soft);">Figma</span></div></div></div>
-<div class="fade-up" style="border-top:1px solid var(--border);padding:50px 0;display:grid;grid-template-columns:1fr 2fr;gap:60px;"><div><span style="font-size:10px;letter-spacing:3px;color:var(--accent);display:block;margin-bottom:12px;">02</span><h3 style="font-family:var(--font-display);font-size:32px;font-weight:600;line-height:1.1;">Brand<br>Identity</h3></div><div><p style="color:var(--text-soft);line-height:1.9;font-size:15px;margin-bottom:25px;">Building memorable brands from the ground up. Logos, color palettes, typography systems and brand guidelines that stand out.</p><div style="display:flex;flex-wrap:wrap;gap:10px;"><span style="font-size:10px;border:1px solid var(--border);padding:6px 16px;border-radius:30px;color:var(--text-soft);">Logo Design</span><span style="font-size:10px;border:1px solid var(--border);padding:6px 16px;border-radius:30px;color:var(--text-soft);">Brand Guidelines</span><span style="font-size:10px;border:1px solid var(--border);padding:6px 16px;border-radius:30px;color:var(--text-soft);">Visual Identity</span></div></div></div>
-<div class="fade-up" style="border-top:1px solid var(--border);padding:50px 0;display:grid;grid-template-columns:1fr 2fr;gap:60px;"><div><span style="font-size:10px;letter-spacing:3px;color:var(--accent);display:block;margin-bottom:12px;">03</span><h3 style="font-family:var(--font-display);font-size:32px;font-weight:600;line-height:1.1;">Packaging<br>Design</h3></div><div><p style="color:var(--text-soft);line-height:1.9;font-size:15px;margin-bottom:25px;">Striking and functional packaging designs that grab attention and deliver premium unboxing experiences.</p><div style="display:flex;flex-wrap:wrap;gap:10px;"><span style="font-size:10px;border:1px solid var(--border);padding:6px 16px;border-radius:30px;color:var(--text-soft);">3D Mockups</span><span style="font-size:10px;border:1px solid var(--border);padding:6px 16px;border-radius:30px;color:var(--text-soft);">Print Design</span><span style="font-size:10px;border:1px solid var(--border);padding:6px 16px;border-radius:30px;color:var(--text-soft);">Dieline Layout</span></div></div></div>
-<div class="fade-up" style="border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:50px 0;display:grid;grid-template-columns:1fr 2fr;gap:60px;"><div><span style="font-size:10px;letter-spacing:3px;color:var(--accent);display:block;margin-bottom:12px;">04</span><h3 style="font-family:var(--font-display);font-size:32px;font-weight:600;line-height:1.1;">Social Media<br>Design</h3></div><div><p style="color:var(--text-soft);line-height:1.9;font-size:15px;margin-bottom:25px;">High-impact posts, banners and campaign creatives that communicate your message beautifully across all platforms.</p><div style="display:flex;flex-wrap:wrap;gap:10px;"><span style="font-size:10px;border:1px solid var(--border);padding:6px 16px;border-radius:30px;color:var(--text-soft);">Posts &amp; Stories</span><span style="font-size:10px;border:1px solid var(--border);padding:6px 16px;border-radius:30px;color:var(--text-soft);">Banners</span><span style="font-size:10px;border:1px solid var(--border);padding:6px 16px;border-radius:30px;color:var(--text-soft);">Campaigns</span></div></div></div>
-</div></section>
+<section class="hero services-hero" style="min-height:42vh;padding-bottom:0;"><div class="hero-container"><div class="hero-left"><div class="hero-status reveal-up"><span class="status-line"></span>MY EXPERTISE</div><div class="hero-heading"><div class="hero-line"><span class="hero-word">UI/UX</span></div><div class="hero-line"><span class="hero-word outline-text">SERVICES.</span></div></div></div></div></section>
+<section class="services-wrap">
+    <div class="service-row reveal-up"><span class="service-number">01</span><h3 class="service-title">UX Research<br>&amp; Strategy</h3><div class="service-copy"><p>Understanding users, their needs, and their goals to shape the right product direction. I turn insights into practical design decisions and clear user journeys.</p><div class="service-tags"><span>User Research</span><span>Competitor Analysis</span><span>User Personas</span><span>User Journey</span></div></div></div>
+    <div class="service-row reveal-up"><span class="service-number">02</span><h3 class="service-title">UI Interface<br>Design</h3><div class="service-copy"><p>Creating modern, consistent, and visually engaging interfaces for websites and mobile apps, with a strong focus on clarity, accessibility, and usability.</p><div class="service-tags"><span>Web UI</span><span>Mobile App UI</span><span>Visual Design</span><span>Design Principles</span></div></div></div>
+    <div class="service-row reveal-up"><span class="service-number">03</span><h3 class="service-title">Wireframing<br>&amp; Prototyping</h3><div class="service-copy"><p>Mapping screen layouts and building interactive prototypes to test ideas, understand flows, and communicate how a product should work before development.</p><div class="service-tags"><span>Low-Fidelity Wireframes</span><span>High-Fidelity Prototypes</span><span>User Flows</span><span>Figma</span></div></div></div>
+    <div class="service-row reveal-up"><span class="service-number">04</span><h3 class="service-title">Responsive<br>Web Design</h3><div class="service-copy"><p>Designing flexible website experiences that work smoothly across desktop, tablet, and mobile screens while keeping layouts consistent and easy to navigate.</p><div class="service-tags"><span>Desktop Design</span><span>Mobile Responsive</span><span>Tablet Layouts</span><span>Usability</span></div></div></div>
+    <div class="service-row reveal-up"><span class="service-number">05</span><h3 class="service-title">Design Systems<br>&amp; Components</h3><div class="service-copy"><p>Building reusable UI components and visual guidelines that keep digital products consistent, scalable, and easier to maintain as they grow.</p><div class="service-tags"><span>UI Components</span><span>Typography Systems</span><span>Color Styles</span><span>Figma Libraries</span></div></div></div>
+    <div class="service-row reveal-up"><span class="service-number">06</span><h3 class="service-title">Dashboard<br>&amp; SaaS Design</h3><div class="service-copy"><p>Organizing complex information into clear dashboards and SaaS interfaces, helping users understand data, complete tasks, and manage workflows with confidence.</p><div class="service-tags"><span>Admin Dashboards</span><span>Data Visualization</span><span>CRM Interfaces</span><span>SaaS Products</span></div></div></div>
+    <div class="service-note reveal-up"><div><small>MY DESIGN APPROACH</small><h2>FUNCTIONAL BY DESIGN.<br><em>BUILT FOR PEOPLE.</em></h2></div><p>Every screen has a purpose. I combine user-focused thinking with clean visual design to create digital experiences that feel simple, consistent, and effective.</p></div>
+</section>
 </main>
-
 <footer class="footer">
     <div class="footer-cta-row"><div class="footer-cta-inner"><div class="footer-cta-text"><span class="footer-cta-label">READY TO COLLABORATE?</span><h2 class="footer-cta-heading">LETS BUILD<br>SOMETHING<br><em>GREAT.</em></h2></div><a href="contact.html" class="footer-cta-btn magnetic">START A PROJECT &#8599;</a></div></div>
     <div class="footer-main">
-        <div class="footer-brand">
-            <!-- <div class="footer-profile-img"><img src="hammad.png" alt="Hammad"></div> -->
-            <a href="index.html" class="footer-logo">HAMMAD<span>.</span></a><p class="footer-tagline">Graphic Designer<br>&amp; UI/UX Designer</p><span class="footer-badge">&#9679; Available For Work</span></div>
+        <div class="footer-brand"><a href="index.html" class="footer-logo">HAMMAD<span>.</span></a><p class="footer-tagline">UI/UX Designer</p><span class="footer-badge">&#9679; Available For Work</span></div>
         <div class="footer-col"><span class="footer-col-label">PAGES</span><div class="footer-page-links"><a href="index.html" class="footer-page-link"><span class="fp-num">01</span>Home</a><a href="about.html" class="footer-page-link"><span class="fp-num">02</span>About</a><a href="services.html" class="footer-page-link"><span class="fp-num">03</span>Services</a><a href="projects.html" class="footer-page-link"><span class="fp-num">04</span>Projects</a><a href="skills.html" class="footer-page-link"><span class="fp-num">05</span>Skills</a><a href="contact.html" class="footer-page-link"><span class="fp-num">06</span>Contact</a></div></div>
-        <div class="footer-col"><span class="footer-col-label">FIND ME ON</span><div class="footer-social-links"><a href="https://www.behance.net/hammadiftikha" target="_blank" class="footer-social-pill">Behance<span>&#8599;</span></a><a href="https://dribbble.com/h-a-m-m-a-d" target="_blank" class="footer-social-pill">Dribbble<span>&#8599;</span></a><a href="https://www.linkedin.com/in/hammad-iftikhar-91bab0430/" target="_blank" class="footer-social-pill">LinkedIn<span>&#8599;</span></a><a href="https://instagram.com/hammadiftikharr/" target="_blank" class="footer-social-pill">Instagram<span>&#8599;</span></a></div></div>
+        <div class="footer-col"><span class="footer-col-label">FIND ME ON</span><div class="footer-social-links"><a href="https://www.behance.net/hammadiftikha" target="_blank" rel="noopener" class="footer-social-pill">Behance<span>&#8599;</span></a><a href="https://dribbble.com/h-a-m-m-a-d" target="_blank" rel="noopener" class="footer-social-pill">Dribbble<span>&#8599;</span></a><a href="https://www.linkedin.com/in/hammad-iftikhar-91bab0430/" target="_blank" rel="noopener" class="footer-social-pill">LinkedIn<span>&#8599;</span></a><a href="https://instagram.com/hammadiftikharr/" target="_blank" rel="noopener" class="footer-social-pill">Instagram<span>&#8599;</span></a></div></div>
     </div>
     <div class="footer-bottom"><span>&copy; 2026 HAMMAD. ALL RIGHTS RESERVED.</span><span>DESIGN &bull; CREATE &bull; EXPERIENCE</span><button class="back-to-top" id="backToTop">BACK TO TOP &#8593;</button></div>
 </footer>
