@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #080808;
+    --white: #f5f5f0;
+    --gray: #777;
+    --line: #222;
+    --lime: #c8ff38;
+}
+
+body {
+    background: var(--black);
+    color: var(--white);
+    font-family: Arial, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 28px 40px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: var(--lime);
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    font-size: 10px;
+    color: #666;
+}
+
+nav a:hover,
+nav a.active {
+    color: white;
+}
+
+main {
+    max-width: 1400px;
+    margin: auto;
+    padding: 170px 40px;
+}
+
+.eyebrow,
+.service-bottom small {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #666;
+}
+
+.title {
+    font-size: clamp(70px, 12vw, 160px);
+    line-height: .8;
+    letter-spacing: -8px;
+    margin: 35px 0 90px;
+}
+
+.title span {
+    color: transparent;
+    -webkit-text-stroke: 1px #777;
+}
+
+.services {
+    border-top: 1px solid var(--line);
+}
+
+.services article {
+    display: grid;
+    grid-template-columns: 60px 1fr 1fr 50px;
+    gap: 25px;
+    align-items: center;
+    padding: 45px 10px;
+    border-bottom: 1px solid var(--line);
+    transition: .5s;
+}
+
+.services article:hover {
+    padding-left: 30px;
+    background: #0e0e0e;
+}
+
+.services article > span {
+    color: var(--lime);
+    font-size: 9px;
+}
+
+.services h2 {
+    font-size: clamp(25px,4vw,55px);
+    font-weight: 500;
+}
+
+.services p {
+    color: #666;
+    font-size: 11px;
+    line-height: 1.8;
+    max-width: 350px;
+}
+
+.services b {
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.service-bottom {
+    margin-top: 150px;
+    padding: 100px 0;
+    border-top: 1px solid var(--line);
+}
+
+.service-bottom h2 {
+    font-size: clamp(60px,9vw,130px);
+    line-height: .82;
+    letter-spacing: -6px;
+    margin: 30px 0 50px;
+}
+
+.service-bottom h2 span {
+    color: transparent;
+    -webkit-text-stroke: 1px #777;
+}
+
+.service-bottom a {
+    display: inline-block;
+    background: var(--lime);
+    color: black;
+    padding: 17px 25px;
+    border-radius: 50px;
+    font-size: 9px;
+    font-weight: bold;
+}
+
+@media(max-width:800px) {
+
+    nav {
+        display: none;
+    }
+
+    .navbar {
+        padding: 20px;
+    }
+
+    main {
+        padding: 130px 20px;
+    }
+
+    .services article {
+        grid-template-columns: 35px 1fr 30px;
+    }
+
+    .services p {
+        display: none;
+    }
+}
