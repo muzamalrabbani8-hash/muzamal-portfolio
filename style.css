@@ -3864,3 +3864,201 @@ img {
     }
 
 }
+
+/* ======================================================
+   COMPREHENSIVE RESPONSIVE ENHANCEMENTS
+   Fixes mobile layout for all pages: Home, About, Services,
+   Projects, Skills, Contact, Case Studies
+====================================================== */
+
+/* Mobile cursor disabled on touch devices */
+@media (hover: none) and (pointer: coarse) {
+    .cursor-dot,
+    .cursor-circle {
+        display: none !important;
+    }
+    * {
+        cursor: auto !important;
+    }
+}
+
+@media (max-width: 992px) {
+    .cursor-dot,
+    .cursor-circle {
+        display: none !important;
+    }
+    * {
+        cursor: auto !important;
+    }
+
+    /* Container global padding */
+    :root {
+        --container: 100%;
+    }
+    
+    body {
+        overflow-x: hidden;
+    }
+
+    /* Navbar fixes */
+    .nav-container {
+        padding: 0 20px;
+    }
+    .available-box {
+        display: none !important;
+    }
+    .menu-btn {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        z-index: 1001;
+    }
+    .nav-menu {
+        display: none !important;
+    }
+    
+    /* Footer responsiveness */
+    .footer-cta-row {
+        padding: 40px 20px !important;
+    }
+    .footer-cta-inner {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 25px !important;
+    }
+    .footer-cta-heading {
+        font-size: clamp(32px, 8vw, 56px) !important;
+    }
+    .footer-main {
+        grid-template-columns: 1fr !important;
+        gap: 40px !important;
+        padding: 40px 20px !important;
+    }
+    .footer-bottom {
+        flex-direction: column !important;
+        gap: 15px !important;
+        text-align: center !important;
+        padding: 25px 20px !important;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Global Section Paddings */
+    main section,
+    section[style*="padding:80px"],
+    section[style*="padding: 80px"] {
+        padding: 50px 20px 80px !important;
+    }
+
+    /* Hero Sections */
+    .hero {
+        min-height: auto !important;
+        padding-top: 120px !important;
+        padding-bottom: 40px !important;
+    }
+    .hero-container {
+        padding: 0 20px !important;
+    }
+    .hero-heading {
+        margin-bottom: 25px !important;
+    }
+    .hero-word {
+        font-size: clamp(42px, 12vw, 75px) !important;
+        line-height: 1.05 !important;
+    }
+
+    /* Grid layout breakdowns for About, Skills, Contact, Projects */
+    div[style*="display:grid"],
+    div[style*="display: grid"] {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 40px !important;
+    }
+
+    /* About Page Mobile */
+    div[style*="aspect-ratio:4/5"],
+    div[style*="aspect-ratio: 4/5"] {
+        max-width: 320px !important;
+        margin: 0 auto 20px !important;
+    }
+    div[style*="grid-template-columns: 1fr 1fr"],
+    div[style*="grid-template-columns:1fr 1fr"] {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 20px !important;
+    }
+
+    /* Projects Page Mobile Cards */
+    article.fade-up[style*="grid-template-columns"],
+    article[style*="display:grid"] {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 25px !important;
+    }
+    article.fade-up div[style*="order:2"] {
+        order: 2 !important;
+    }
+    article.fade-up div[style*="order:1"] {
+        order: 1 !important;
+    }
+    article.fade-up a[style*="aspect-ratio"],
+    article.fade-up div[style*="aspect-ratio"] {
+        width: 100% !important;
+        aspect-ratio: 16/10 !important;
+    }
+
+    /* Contact Page Mobile Form */
+    #contactForm,
+    form[style*="display:flex"] {
+        width: 100% !important;
+        gap: 25px !important;
+    }
+    #contactForm button[type="submit"] {
+        width: 100% !important;
+        text-align: center !important;
+        justify-content: center !important;
+    }
+
+    /* Typography clamp adjustments */
+    h2[style*="font-family:var(--font-display)"],
+    h3[style*="font-family:var(--font-display)"] {
+        font-size: clamp(26px, 7vw, 36px) !important;
+    }
+
+    /* Service Items Stack */
+    .service-row,
+    .services-list {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 30px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-container {
+        padding: 0 16px;
+    }
+    .logo {
+        font-size: 22px !important;
+    }
+    .theme-toggle-btn {
+        width: 36px !important;
+        height: 36px !important;
+        font-size: 14px !important;
+    }
+    .menu-btn {
+        width: 40px !important;
+        height: 40px !important;
+    }
+    .hero-word {
+        font-size: clamp(38px, 11vw, 54px) !important;
+    }
+    div[style*="grid-template-columns: 1fr 1fr"],
+    div[style*="grid-template-columns:1fr 1fr"] {
+        grid-template-columns: 1fr 1fr !important;
+        gap: 15px !important;
+    }
+    div[style*="font-size:48px"] {
+        font-size: 34px !important;
+    }
+}
