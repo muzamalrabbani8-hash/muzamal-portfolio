@@ -84,28 +84,43 @@
     }
 
     btn.disabled = true;
-    btn.textContent = 'Preparing...';
+    btn.textContent = 'Sending...';
     btn.style.opacity = '0.7';
 
-    /* Open email client with pre-filled content */
-    var subject = encodeURIComponent('Project Inquiry' + (project ? ' - ' + project : ''));
-    var body = encodeURIComponent(
-      'Hi Hammad,\n\n' +
-      'Name: ' + name + '\n' +
-      'Email: ' + email + '\n' +
-      (project ? 'Project Type: ' + project + '\n' : '') +
-      '\nMessage:\n' + message + '\n\n' +
-      'Best regards,\n' + name
-    );
-    window.location.href = 'mailto:hammadiftikhar09@gmail.com?subject=' + subject + '&body=' + body;
-    showStatus('Opening your email app... Message is ready to send!', 'var(--accent)');
-    form.reset();
+    /* ---- Web3Forms — messages go directly to your Gmail ---- */
+    /* Get your free access key from: https://web3forms.com   */
+    var ACCESS_KEY = 'b8eb2edb-b927-4fe4-ae7a-1a9213a4ce2d';
 
-    setTimeout(function(){
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        access_key: ACCESS_KEY,
+        subject: 'New Project Inquiry' + (project ? ' - ' + project : ''),
+        from_name: name,
+        name: name,
+        email: email,
+        project_type: project || 'Not specified',
+        message: message
+      })
+    })
+    .then(function(res){ return res.json(); })
+    .then(function(data){
+      if(data.success){
+        showStatus('Message sent! I will get back to you soon. \u2713', 'var(--accent)');
+        form.reset();
+      } else {
+        showStatus('Failed to send. Please try again or email directly.', '#ff6b6b');
+      }
+    })
+    .catch(function(){
+      showStatus('Network error. Please email: hammadiftikhar09@gmail.com', '#ff6b6b');
+    })
+    .finally(function(){
       btn.disabled = false;
       btn.textContent = 'Send Message \u2197';
       btn.style.opacity = '1';
-    }, 2000);
+    });
   });
 
   function showStatus(msg, color){
