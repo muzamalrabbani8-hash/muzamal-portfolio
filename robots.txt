@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://muzamaliftikhar.netlify.app/sitemap.xml
+Sitemap: https://muzamalrabbani8-hash.github.io/muzamal-portfolio/sitemap.xml
 
