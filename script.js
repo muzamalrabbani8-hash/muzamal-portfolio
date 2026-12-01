@@ -1,5 +1,11 @@
 document.addEventListener('DOMContentLoaded', () => {
 
+    // Open external website links in a new tab.
+    document.querySelectorAll('a[href^="http://"], a[href^="https://"]').forEach(link => {
+        link.setAttribute('target', '_blank');
+        link.setAttribute('rel', 'noopener noreferrer');
+    });
+
     // ========================================================
     // 1. PAGE LOADER
     //    Supports both old (#loader) and new (#pageLoader) IDs
