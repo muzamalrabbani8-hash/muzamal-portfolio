@@ -42,12 +42,10 @@
 <section style="padding:80px 40px 150px;max-width:var(--container);margin:auto;"><div style="display:grid;grid-template-columns:1fr 1.4fr;gap:80px;align-items:start;">
 <div class="fade-up"><h3 style="font-family:var(--font-display);font-size:30px;font-weight:600;margin-bottom:20px;line-height:1.2;">Get In Touch</h3><p style="color:var(--text-soft);line-height:1.9;margin-bottom:50px;font-size:14px;">Have a project in mind or just want to say hi? I am currently open to new opportunities and freelance projects.</p><div style="display:flex;flex-direction:column;gap:30px;"><div style="border-top:1px solid var(--border);padding-top:25px;"><span style="display:block;font-size:9px;color:var(--text-muted);letter-spacing:3px;text-transform:uppercase;margin-bottom:10px;">Email</span><a href="mailto:muzamalrabbani8@gmail.com" style="font-size:20px;color:var(--accent);font-family:var(--font-display);">muzamalrabbani8@gmail.com</a></div><div style="border-top:1px solid var(--border);padding-top:25px;"><span style="display:block;font-size:9px;color:var(--text-muted);letter-spacing:3px;text-transform:uppercase;margin-bottom:10px;">Social</span><div style="display:flex;gap:16px;flex-wrap:wrap;"><a href="https://www.behance.net/muzamalrabbani1" target="_blank" style="font-size:13px;color:var(--text-soft);">Behance &#8599;</a><a href="https://www.linkedin.com/in/muzamal-rabbani-929677422/" target="_blank" style="font-size:13px;color:var(--text-soft);">LinkedIn &#8599;</a><a href="https://instagram.com/muzamaliftikharr/" target="_blank" style="font-size:13px;color:var(--text-soft);">Instagram &#8599;</a></div></div></div></div>
 <div class="fade-up">
-<form id="contactForm" action="https://formsubmit.co/ajax/muzamalrabbani8@gmail.com" method="POST" style="display:flex;flex-direction:column;gap:35px;">
-  <input type="hidden" name="_subject" value="New Portfolio Project Inquiry">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_captcha" value="false">
-  <input type="hidden" name="_next" value="https://muzamalrabbani8-hash.github.io/muzamal-portfolio/contact.html?sent=true">
-  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<form id="contactForm" style="display:flex;flex-direction:column;gap:35px;">
+  <input type="hidden" name="access_key" value="30fe93f5-4612-462b-bf3b-29d520751395">
+  <input type="hidden" name="subject" value="New Portfolio Project Inquiry">
+  <input type="hidden" name="from_name" value="Portfolio Contact Form">
   <div>
     <label style="display:block;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--text-muted);margin-bottom:12px;">Your Name</label>
     <input type="text" id="cf-name" name="name" required placeholder="John Doe" style="width:100%;background:transparent;border:none;border-bottom:1px solid var(--border);padding:12px 0;color:var(--text);font-family:var(--font-body);font-size:16px;outline:none;">
@@ -93,13 +91,18 @@
     button.style.opacity = '0.7';
     status.style.display = 'none';
 
-    var payload = new FormData(form);
-    payload.delete('_honey');
-
-    fetch(form.action, {
+    fetch('https://api.web3forms.com/submit', {
       method: 'POST',
-      headers: { 'Accept': 'application/json' },
-      body: payload
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({
+        access_key: '30fe93f5-4612-462b-bf3b-29d520751395',
+        subject: 'New Portfolio Project Inquiry' + (project ? ' - ' + project : ''),
+        from_name: name,
+        name: name,
+        email: email,
+        project_type: project || 'Not specified',
+        message: message
+      })
     })
     .then(function (response) {
       if (!response.ok) throw new Error('Submission failed');
