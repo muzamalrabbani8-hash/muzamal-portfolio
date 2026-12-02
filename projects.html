@@ -15,10 +15,21 @@
         .poster-card a { display:block; overflow:hidden; }
         .poster-card a:hover img { transform:scale(1.035); }
         .poster-card figcaption { padding:12px 14px; color:var(--text-soft); font-size:11px; line-height:1.5; }
+        .brand-project { margin-bottom:56px; }
+        .brand-project h3 { font-family:var(--font-display); font-size:clamp(24px,3vw,36px); margin:0 0 10px; }
+        .brand-project > p { color:var(--text-muted); font-size:13px; line-height:1.7; margin:0 0 24px; }
+        .brand-identity-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px; }
+        .brand-identity-card { margin:0; overflow:hidden; border:1px solid var(--border); border-radius:12px; background:var(--bg-card); }
+        .brand-identity-card a { display:grid; place-items:center; overflow:hidden; aspect-ratio:4/3; background:var(--bg-card); }
+        .brand-identity-card img { display:block; width:100%; height:100%; object-fit:contain; transition:transform .5s ease; }
+        .brand-identity-card a:hover img { transform:scale(1.035); }
+        .brand-identity-card figcaption { padding:12px 14px; color:var(--text-soft); font-size:11px; line-height:1.5; }
         @media (max-width: 760px) {
             .project-category-grid { grid-template-columns: 1fr !important; }
             .poster-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
             .poster-card figcaption { padding:9px; font-size:10px; }
+            .brand-identity-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+            .brand-identity-card figcaption { padding:9px; font-size:10px; }
             .project-filter-links { overflow-x: auto; flex-wrap: nowrap !important; padding-bottom: 8px; }
         }
     </style>
@@ -125,7 +136,52 @@
     <section id="brand-identities" class="fade-up">
       <span style="font-size:9px;letter-spacing:3px;color:var(--accent);">06 / GRAPHIC DESIGN PROJECTS</span>
       <h2 style="font-family:var(--font-display);font-size:clamp(34px,5vw,58px);margin:12px 0 30px;">BRAND IDENTITIES</h2>
-      <div class="project-category-grid" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;"><article style="aspect-ratio:4/3;border:1px dashed var(--border);border-radius:16px;display:grid;place-items:center;text-align:center;padding:30px;background:var(--bg-card);"><div><strong style="font-family:var(--font-display);font-size:24px;">Brand Identity</strong><p style="color:var(--text-muted);font-size:12px;margin-top:10px;">Upload brand identity work here.</p></div></article></div>
+      <div class="brand-project">
+        <h3>Oak &amp; Bean</h3>
+        <p>Specialty coffee brand identity, from logo and color palette to packaging and digital touchpoints.</p>
+        <div class="brand-identity-grid">
+          <figure class="brand-identity-card"><a href="assets/brand-identities/oak-and-bean/oak-bean-00-logo.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/oak-and-bean/oak-bean-00-logo.jpeg" alt="Oak &amp; Bean logo" loading="lazy"></a><figcaption>Logo</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/oak-and-bean/oak-bean-01-color-palette.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/oak-and-bean/oak-bean-01-color-palette.jpeg" alt="Oak &amp; Bean color palette" loading="lazy"></a><figcaption>Color Palette</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/oak-and-bean/oak-bean-02-typography.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/oak-and-bean/oak-bean-02-typography.jpeg" alt="Oak &amp; Bean typography system" loading="lazy"></a><figcaption>Typography</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/oak-and-bean/oak-bean-03-coffee-bag.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/oak-and-bean/oak-bean-03-coffee-bag.jpeg" alt="Oak &amp; Bean coffee bag packaging" loading="lazy"></a><figcaption>Coffee Bag Packaging</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/oak-and-bean/oak-bean-04-coffee-cup.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/oak-and-bean/oak-bean-04-coffee-cup.jpeg" alt="Oak &amp; Bean coffee cup mockup" loading="lazy"></a><figcaption>Coffee Cup</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/oak-and-bean/oak-bean-05-shopping-bag.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/oak-and-bean/oak-bean-05-shopping-bag.jpeg" alt="Oak &amp; Bean shopping bag branding" loading="lazy"></a><figcaption>Shopping Bag</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/oak-and-bean/oak-bean-06-business-card.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/oak-and-bean/oak-bean-06-business-card.jpeg" alt="Oak &amp; Bean business card design" loading="lazy"></a><figcaption>Business Card</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/oak-and-bean/oak-bean-07-thank-you-card.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/oak-and-bean/oak-bean-07-thank-you-card.jpeg" alt="Oak &amp; Bean thank-you card design" loading="lazy"></a><figcaption>Thank-You Card</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/oak-and-bean/oak-bean-08-website-showcase.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/oak-and-bean/oak-bean-08-website-showcase.jpeg" alt="Oak &amp; Bean website design showcase" loading="lazy"></a><figcaption>Website Showcase</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/oak-and-bean/oak-bean-09-instagram-feed.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/oak-and-bean/oak-bean-09-instagram-feed.jpeg" alt="Oak &amp; Bean Instagram feed" loading="lazy"></a><figcaption>Instagram Feed</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/oak-and-bean/oak-bean-10-brand-showcase.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/oak-and-bean/oak-bean-10-brand-showcase.jpeg" alt="Oak &amp; Bean brand showcase" loading="lazy"></a><figcaption>Brand Showcase</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/oak-and-bean/oak-bean-11-crafted-for-slow-mornings.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/oak-and-bean/oak-bean-11-crafted-for-slow-mornings.jpeg" alt="Oak &amp; Bean crafted for slow mornings campaign" loading="lazy"></a><figcaption>Crafted for Slow Mornings</figcaption></figure>
+        </div>
+      </div>
+      <div class="brand-project">
+        <h3>HUMID</h3>
+        <p>Luxury skincare brand identity featuring packaging, product visuals, stationery, and digital applications.</p>
+        <div class="brand-identity-grid">
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-01-brand-hero.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-01-brand-hero.jpeg" alt="HUMID skincare brand hero" loading="lazy"></a><figcaption>Brand Hero</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-02-campaign.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-02-campaign.jpeg" alt="HUMID skincare campaign" loading="lazy"></a><figcaption>Skincare Campaign</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-03-horizontal-logo.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-03-horizontal-logo.jpeg" alt="HUMID horizontal logo" loading="lazy"></a><figcaption>Horizontal Logo</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-04-logo.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-04-logo.jpeg" alt="HUMID skincare logo" loading="lazy"></a><figcaption>Logo</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-05-cleanser.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-05-cleanser.jpeg" alt="HUMID gentle cleanser packaging" loading="lazy"></a><figcaption>Gentle Cleanser</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-06-website-showcase.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-06-website-showcase.jpeg" alt="HUMID skincare website showcase" loading="lazy"></a><figcaption>Website Showcase</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-07-color-palette.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-07-color-palette.jpeg" alt="HUMID brand color palette" loading="lazy"></a><figcaption>Color Palette</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-08-serum-packaging.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-08-serum-packaging.jpeg" alt="HUMID hydrating serum packaging" loading="lazy"></a><figcaption>Hydrating Serum</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-09-instagram-feed.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-09-instagram-feed.jpeg" alt="HUMID Instagram feed" loading="lazy"></a><figcaption>Instagram Feed</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-10-packaging-collection.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-10-packaging-collection.jpeg" alt="HUMID skincare packaging collection" loading="lazy"></a><figcaption>Packaging Collection</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-11-brand-moodboard.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-11-brand-moodboard.jpeg" alt="HUMID brand identity moodboard" loading="lazy"></a><figcaption>Brand Moodboard</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-12-hydrating-toner.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-12-hydrating-toner.jpeg" alt="HUMID hydrating toner packaging" loading="lazy"></a><figcaption>Hydrating Toner</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-13-daily-moisturizer.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-13-daily-moisturizer.jpeg" alt="HUMID daily moisturizer packaging" loading="lazy"></a><figcaption>Daily Moisturizer</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-14-product-collection.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-14-product-collection.jpeg" alt="HUMID skincare product collection" loading="lazy"></a><figcaption>Product Collection</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-15-sunscreen.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-15-sunscreen.jpeg" alt="HUMID daily sunscreen packaging" loading="lazy"></a><figcaption>Daily Sunscreen</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-16-shipping-box.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-16-shipping-box.jpeg" alt="HUMID skincare shipping box" loading="lazy"></a><figcaption>Shipping Box</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-17-thank-you-card.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-17-thank-you-card.jpeg" alt="HUMID thank-you card" loading="lazy"></a><figcaption>Thank-You Card</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-18-shopping-bag.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-18-shopping-bag.jpeg" alt="HUMID branded shopping bag" loading="lazy"></a><figcaption>Shopping Bag</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-19-face-mist.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-19-face-mist.jpeg" alt="HUMID hydrating face mist packaging" loading="lazy"></a><figcaption>Hydrating Face Mist</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-20-typography.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-20-typography.jpeg" alt="HUMID brand typography system" loading="lazy"></a><figcaption>Typography</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-21-business-card.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-21-business-card.jpeg" alt="HUMID business card design" loading="lazy"></a><figcaption>Business Card</figcaption></figure>
+          <figure class="brand-identity-card"><a href="assets/brand-identities/humid/humid-22-brand-stationery.jpeg" target="_blank" rel="noopener"><img src="assets/brand-identities/humid/humid-22-brand-stationery.jpeg" alt="HUMID brand stationery" loading="lazy"></a><figcaption>Brand Stationery</figcaption></figure>
+        </div>
+      </div>
     </section>
   </div>
 </section>
